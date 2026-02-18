@@ -120,8 +120,7 @@ export function Layout() {
               <h4 className="font-semibold text-white mb-3">Contato</h4>
               <ul className="space-y-1 text-sm text-white/80 break-words">
                 <li><a href="mailto:contato@321emprego.com.br" className="hover:text-white transition-colors">contato@321emprego.com.br</a></li>
-                <li><a href="https://wa.me/5521994447379" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">(21) 99444-7379</a></li>
-                <li>Teresópolis, RJ</li>
+                <li>São Paulo, SP</li>
               </ul>
             </div>
             <div>
