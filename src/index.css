@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-turquesa: #00C4B3;
+  --color-verde-agua: #5ED3B5;
+  --color-laranja: #F28C64;
+  --color-azul-escuro: #0E2A47;
+  --color-cinza: #E6E9EB;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  @apply antialiased min-h-screen;
+  background-color: #ffffff;
+  color: #1f2937;
+  overflow-x: hidden;
+}
+
+a:hover {
+  opacity: 0.9;
+}
